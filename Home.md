@@ -84,13 +84,17 @@ Based on the flowchart a [prototype](https://www.figma.com/file/OIhsoENlnnvKNYXF
 
 # UX Research
 ## State of research
+
 Although the prototype was showed to partner projects, no research has been done at the beginning of the project due to a lack of resources. It is therefore imporant to keep in mind that the app is still 'under construction'  and will probably change over time. For this, user testing can be used for getting feedback and improving the app usability.
 
 ## Getting feedback and improve app
+
 Possible ways of getting feedback:
 * Evaluation using heuristics principles
   * Including RLI people involved in the project
+  * Including partners involved in the project
 * Informal method of reviewing
+  * Including RLI colleagues
   * Including partners involved in the project
 * Formal method of reviewing
   * Including 200 bus users -> can be done by TU staff?
