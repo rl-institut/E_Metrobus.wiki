@@ -63,4 +63,12 @@ General concepts about the framework:
 * Glowing Choice (curiosity, leading the user)
   * Emphasize a block over another one
 
+## Open questions
+
+* Is gamification for everyone? If yes, to which extent?
+* Integrate „non-gamified“ content into the app too?
+* What would user „win“ when she finishes the game? (Achievement)
+  * Leaderboard → Comparison with other users
+  * Share on social media platforms
+
 # UX Research
