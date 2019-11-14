@@ -14,9 +14,9 @@ Welcome to the E_Metrobus wiki!
   * Was bringt die Fahrt mit dem Ebus für den einzelnen CO2-Fußabdruck?
   * Wie sieht der Vergleich mit anderen Verkehrsmitteln aus?
 
-# Description
+# Gamification
 
-
+Concept of Gamification was chosen to captivate the attention of users (instead of displaying a purely information-heavy website).
 
 ## Use of gamification concepts: Octalysis Framework
 
@@ -72,5 +72,11 @@ General concepts about the framework:
 * What would user „win“ when she finishes the game? (Achievement)
   * Leaderboard → Comparison with other users
   * Share on social media platforms
+
+# App Structure
+
+A flowchart (from 09.09.2019) based on research done about gamification was designed.
+
+![2019_09_19_Flowchart_Emetrobus](https://user-images.githubusercontent.com/33999424/68871031-190c8e80-06fc-11ea-8a6c-309ea6f65359.png)
 
 # UX Research
