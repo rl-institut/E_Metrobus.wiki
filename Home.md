@@ -105,14 +105,14 @@ Although the prototype was showed to partner projects, no research has been done
 ### User Scenarios
 They can be to define specific tasks that need to be tested and analyzed.
 
-1. Als User, der nicht viel Zeit hat, möchte ich einen schnellen Eindruck vom App und die wichtigsten Informationen bekommen (90 Sek.)
-* Welche Informationen bekomme ich? Verstehe ich, worum es geht (Projekt)?
-1.  Als User, der sich für das Thema interessiert, möchte ich so viele Informationen wie möglich bekommen (keine Zeitbegrenzung)
-* Verstehe ich schnell, wo ich die Informationen bekommen kann, die ich suche?
-1. Als User, der sich für das Quiz (als Spiel) interessiert, möchte ich alle Fragen beantworten können
-* Wie einfach ist das Quiz zu nutzen?
-* Verstehe ich, was ich richtig oder falsch geantwortet habe?
-* Kann ich sehen, was mein Score ist?
-* Kann ich einfach meinen Score auf Social Medien teilen?
-* Kann ich meinen Score mit dem von anderen vergleichen?
-* Was habe ich beim Quiz gelernt?
+1. _Als User, der nicht viel Zeit hat, möchte ich einen schnellen Eindruck vom App und die wichtigsten Informationen bekommen_ (90 Sek.)
+  * _Welche Informationen bekomme ich? Verstehe ich, worum es geht (Projekt)?_
+2.  Als User, der sich für das Thema interessiert, möchte ich so viele Informationen wie möglich bekommen (keine Zeitbegrenzung)
+  * Verstehe ich schnell, wo ich die Informationen bekommen kann, die ich suche?
+3. _Als User, der sich für das Quiz (als Spiel) interessiert, möchte ich alle Fragen beantworten können_
+  * Wie einfach ist das Quiz zu nutzen?
+  * Verstehe ich, was ich richtig oder falsch geantwortet habe?
+  * Kann ich sehen, was mein Score ist?
+  * Kann ich einfach meinen Score auf Social Medien teilen?
+  * Kann ich meinen Score mit dem von anderen vergleichen?
+  * Was habe ich beim Quiz gelernt?
