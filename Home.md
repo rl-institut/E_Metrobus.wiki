@@ -116,3 +116,6 @@ They can be to define specific tasks that need to be tested and analyzed.
   * Kann ich einfach meinen Score auf Social Medien teilen?
   * Kann ich meinen Score mit dem von anderen vergleichen?
   * Was habe ich beim Quiz gelernt?
+
+### Links
+[https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide](https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide)
