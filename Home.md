@@ -91,7 +91,7 @@ Although the prototype was showed to partner projects, no research has been done
 
 ### Possible ways of getting feedback:
 
-* Evaluation using heuristics principles
+* [Evaluation using heuristics principles](https://github.com/rl-institut/E_Metrobus/wiki/Usability-Heuristics-for-UI-Design)
   * Including RLI people involved in the project
   * Including partners involved in the project
 * Informal method of reviewing
