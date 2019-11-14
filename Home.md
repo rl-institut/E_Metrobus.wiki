@@ -83,3 +83,16 @@ A flowchart (from 09.09.2019) based on research done about gamification was desi
 Based on the flowchart a [prototype](https://www.figma.com/file/OIhsoENlnnvKNYXFehjND2/Concept_2019_09_19?node-id=0%3A1) was created.
 
 # UX Research
+## State of research
+Although the prototype was showed to partner projects, no research has been done at the beginning of the project due to a lack of resources. It is therefore imporant to keep in mind that the app is still 'under construction'  and will probably change over time. For this, user testing can be used for getting feedback and improving the app usability.
+
+## Getting feedback and improve app
+Possible ways of getting feedback:
+* Evaluation using heuristics principles
+  * Including RLI people involved in the project
+* Informal method of reviewing
+  * Including partners involved in the project
+* Formal method of reviewing
+  * Including 200 bus users -> can be done by TU staff?
+  * Set of (open-ended) questions needs to be predefined
+  * Answers need to be categorized (e.g. code - content) in order to be analyzed
