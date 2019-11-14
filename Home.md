@@ -119,3 +119,7 @@ They can be to define specific tasks that need to be tested and analyzed.
 
 ### Links
 [https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide](https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide)
+
+# UI Design
+## Animation
+[https://material.io/design/motion/understanding-motion.html#principles](https://material.io/design/motion/understanding-motion.html#principles)
