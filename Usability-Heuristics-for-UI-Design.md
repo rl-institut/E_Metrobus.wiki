@@ -16,6 +16,8 @@ Source: [https://www.nngroup.com/articles/ten-usability-heuristics/](https://www
 
 ## Analyzing the app using these heuristics
 
+These principles should help discover possible issues future users could encounter when using the app.
+
 ### Onboarding
 
 | | Landing page  | Stations slider | Results (animated) | Dashboard (tour) |
