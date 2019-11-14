@@ -27,17 +27,17 @@ General concepts about the framework:
 * „Positive“ motivators at the top of the framework
 * Always focus on how you want the users to feel instead of what types of game you want to implement
 
-Examples of drives that can be used:
+## Examples of drives from Octalysis Framework that can be used
 
 1. **Epic Meaning & Calling**
 * Urge of being part of something bigger than oneself
 * Drive usually introduced when at the beginning (discovery phase, onboarding)
 * Possibillities:
-  * **Narrative at the start** (story to give people a larger context) → Explain shortly what it is about and why it is important that users care about it (inclusion of the self in the whole → environment)
-  * **Humanity hero** → Make users aware that they have an impact on the environment and therefore can influence it positively
-  * **Free lunch** → Give winners freebies (Free ticket for 200 bus line?)
+  * Narrative at the start (story to give people a larger context) → Explain shortly what it is about and why it is important that users care about it (inclusion of the self in the whole → environment)
+  * Humanity hero → Make users aware that they have an impact on the environment and therefore can influence it positively
+  * Free lunch → Give winners freebies (Free ticket for 200 bus line?)
 
-2. Development & Accomplishment
+2. **Development & Accomplishment**
 * Make progress
   * Answer questions and reach 100% proficiency
 * Develop skills
@@ -46,5 +46,21 @@ Examples of drives that can be used:
   * Learn about own impact
 * Overcome challenges
   * ?
+
+3. **Empowerment of Creativity & Feedback**
+* Milestone unlock
+  * Unlock the „ICH“ block before being able to interact with the other blocks
+* Poisen Picker/Choice Perception (make the user feel they are empowered to make a choice)
+  * Users have to choose which block they can interact with
+
+4. **Social Influence & Relatedness**
+* Touting Flag (obvious display showing the achievement of the users)
+  * XXX users have reached first level, XX have reached second level, X have won the game
+* Conformity Anchor 
+  * Display comparison of users with best citizens (e.g. footprints)
+
+5. **Unpredicatbility & Curiosity**
+* Glowing Choice (curiosity, leading the user)
+  * Emphasize a block over another one
 
 # UX Research
