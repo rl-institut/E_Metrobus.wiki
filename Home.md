@@ -73,10 +73,13 @@ General concepts about the framework:
   * Leaderboard → Comparison with other users
   * Share on social media platforms
 
-# App Structure
-
+# App Design
+## Structure
 A flowchart (from 09.09.2019) based on research done about gamification was designed.
 
 ![2019_09_19_Flowchart_Emetrobus](https://user-images.githubusercontent.com/33999424/68871031-190c8e80-06fc-11ea-8a6c-309ea6f65359.png)
+
+## Prototype
+Based on the flowchart a [prototype](https://www.figma.com/file/OIhsoENlnnvKNYXFehjND2/Concept_2019_09_19?node-id=0%3A1) was created.
 
 # UX Research
