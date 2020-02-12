@@ -27,7 +27,7 @@ A secondary color can also be used, but should be used only for smaller elements
 | ------------- | ------------- | ------------- | ------------- |  
 | ![#17BEBB](https://placehold.it/15/17BEBB/000000?text=+) | Secondary-Color | #17BEBB | 65/0/1/25 |
 
-Shades of gray can also be used:
+Shades of gray can also be used as background colors, e.g. to slightly emphasize something:
 
 | Color | Name | HEX | CMYK | 
 | ------------- | ------------- | ------------- | ------------- |  
@@ -39,7 +39,7 @@ Shades of gray can also be used:
 
 These are recommendations only, it is not needed to follow them strictly. But in general, try to use this color combination on a page:
 
-70% **BVG-white**, 20-25% **BVG-Yellow**, 5-10% **BVG-Black**
+70% **BVG-White**, 20-25% **BVG-Yellow**, 5-10% **BVG-Black**
 
 Here is an example (First page where users land when starting the app):
 
