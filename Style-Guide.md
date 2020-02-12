@@ -21,7 +21,7 @@ BVG-Yellow can be used in combination with:
 | ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) | BVG-White | #FFFFFF | 0/0/0/0 |
 | ![#000000](https://placehold.it/15/252424/000000?text=+) | BVG-Black | #252424 | 0/0/0/100 |
 
-A secondary color can also be used, but should be used only for smaller elements. BVG-Yellow should always stay in the foreground.
+A secondary color can also be used, but should be used only for smaller elements. BVG-Yellow should always stay in the foreground:
 
 | Color | Name | HEX | CMYK | 
 | ------------- | ------------- | ------------- | ------------- |  
@@ -48,7 +48,7 @@ Here is an example (First page where users land when starting the app):
 
 The percentage of BVG-White can be reduced if greys are present in the page. The percentage of BVG-Yellow can be increased, but try to keep the BVG-Black to 10-20%, not more.
 
-Background colors, i.e. BVG-Yellow and BVG_Black, can be used in form of squares or circles:
+Background colors, i.e. BVG-Yellow and BVG-Black, can be used in form of squares or circles:
 
 ![Comparison (2)](https://user-images.githubusercontent.com/33999424/74345750-d87de900-4dae-11ea-97ae-b35e73db5ae8.png)
 
@@ -60,9 +60,16 @@ Background colors, i.e. BVG-Yellow and BVG_Black, can be used in form of squares
 
 Roboto is the only font used in the app.
 
-* For paragraph or main text (web), use normal weight (400) and 16px.
-* For headings (web), use bold (700) and 24px.
+### For web 
+
+* For paragraph or main text, use normal weight (400) and 16px.
+* For headings, use bold (700) and 24px.
 * To emphasize a text, use bold (700). To reduce the importance of a text, use light (300).
+
+### For print
+
+* In order to make it consistant with the app, use a font-size for headings that is 1,5 bigger than for paragraph/main text
+* For flyers or posters, this rule doesn't apply, but try not to use more than 3 different font-sizes
 
 ## Recommendations for text color use
 
