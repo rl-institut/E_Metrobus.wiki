@@ -16,10 +16,10 @@ The primary color is taken from the BVG design guidelines:
 
 BVG-Yellow can be used in combination with:
 
-| Colors | HEX | CMYK | 
-| ------------- | ------------- | ------------- | 
-| BVG-White | #FFFFFF | 0/0/0/0 |
-| BVG-Black | #252424 | 0/0/0/100 |
+| Color | Name | HEX | CMYK | 
+| ------------- | ------------- | ------------- | ------------- | 
+| ![#ffffff](https://placehold.it/15/f03c15/000000?text=+) | BVG-White | #FFFFFF | 0/0/0/0 |
+| ![#000000](https://placehold.it/15/f03c15/000000?text=+) | BVG-Black | #252424 | 0/0/0/100 |
 
 A secondary color can also be used, but should be used only for smaller elements. BVG-Yellow should always stay in the foreground.
 
