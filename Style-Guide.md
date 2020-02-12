@@ -10,16 +10,16 @@ Although not the project logo, the e-bus icon can be used to showcase the app.
 
 The primary color is taken from the BVG design guidelines:
 
-| Colors | HEX | CMYK | 
-| ------------- | ------------- | ------------- | 
-| BVG-Yellow | #F0D722 | 0/5/100/0 |
+| Colors | Name | HEX | CMYK | 
+| ------------- | ------------- | ------------- | ------------- | 
+| ![#F0D722](https://placehold.it/15/F0D722/000000?text=+) | BVG-Yellow | #F0D722 | 0/5/100/0 |
 
 BVG-Yellow can be used in combination with:
 
 | Color | Name | HEX | CMYK | 
 | ------------- | ------------- | ------------- | ------------- | 
 | ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) | BVG-White | #FFFFFF | 0/0/0/0 |
-| ![#000000](https://placehold.it/15/000000/000000?text=+) | BVG-Black | #252424 | 0/0/0/100 |
+| ![#000000](https://placehold.it/15/252424/000000?text=+) | BVG-Black | #252424 | 0/0/0/100 |
 
 A secondary color can also be used, but should be used only for smaller elements. BVG-Yellow should always stay in the foreground.
 
