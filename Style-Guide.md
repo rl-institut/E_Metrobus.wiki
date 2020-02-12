@@ -41,4 +41,9 @@ These are recommendations only, it is not needed to follow them strictly. But in
 
 70% BVG-white, 20% BVG-Yellow, 10% BVG-Black
 
+Here is an example:
+
+![iPhone X (4)](https://user-images.githubusercontent.com/33999424/74341541-33f8a880-4da8-11ea-9029-8a0774977a40.png)
+
+
 The percentage of BVG-White can be reduced if greys are present in the page. The percentage of BVG-Yellow can be increased, but try to keep the BVG-Black to 10-20%, not more.
