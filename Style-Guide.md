@@ -68,8 +68,7 @@ Roboto is the only font used in the app.
 
 ### For print
 
-* In order to make it consistant with the app, use a font-size for headings that is 1,5 bigger than for paragraph/main text
-* For flyers or posters, this rule doesn't apply, but try not to use more than 3 different font-sizes
+There are no specifications, but try not to use more than 3 different font-sizes. For exmample, 1x for paragraph/main text, 1.5x for headings and 2.5x for the main heading or content that needs to be emphasized.
 
 ## Recommendations for text color use
 
