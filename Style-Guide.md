@@ -6,13 +6,24 @@ Although not the project logo, the e-bus icon can be used to showcase the app.
 
 # Colors
 
-The primary colors are taken from the BVG design guidelines:
+The primary color is taken from the BVG design guidelines:
 
 | Colors | HEX | CMYK | 
 | ------------- | ------------- | ------------- | 
 | BVG-Yellow | #F0D722 | 0/5/100/0 |
+
+BVG-Yellow can be used in combination with:
+
+| Colors | HEX | CMYK | 
+| ------------- | ------------- | ------------- | 
 | BVG-White | #FFFFFF | 0/0/0/0 |
 | BVG-Black | #252424 | 0/0/0/100 |
+
+A secondary color can also be used, but should be used only for smaller elements. BVG-Yellow should always stay in the foreground.
+
+| Colors | HEX | CMYK | 
+| ------------- | ------------- | ------------- | 
+| Secondary-color | #17BEBB | 65/0/1/25 |
 
 Shades of grey can also be used:
 
