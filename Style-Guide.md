@@ -21,7 +21,7 @@ BVG-Yellow can be used in combination with:
 | ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) | BVG-White | #FFFFFF | 0/0/0/0 |
 | ![#000000](https://placehold.it/15/252424/000000?text=+) | BVG-Black | #252424 | 0/0/0/100 |
 
-A secondary color can also be used, but should be used only for smaller elements. BVG-Yellow should always stay in the foreground:
+A secondary color can also be used, but should be used only for smaller elements. **BVG-Yellow** should always stay the most important color:
 
 | Color | Name | HEX | CMYK | 
 | ------------- | ------------- | ------------- | ------------- |  
@@ -39,16 +39,16 @@ Shades of gray can also be used:
 
 These are recommendations only, it is not needed to follow them strictly. But in general, try to use this color combination on a page:
 
-70% BVG-white, 20-25% BVG-Yellow, 5-10% BVG-Black
+70% **BVG-white**, 20-25% **BVG-Yellow**, 5-10% **BVG-Black**
 
 Here is an example (First page where users land when starting the app):
 
 ![iPhone X (6)](https://user-images.githubusercontent.com/33999424/74341865-c6994780-4da8-11ea-9642-80a735dd8b4c.png)
 
 
-The percentage of BVG-White can be reduced if grays are present in the page. The percentage of BVG-Yellow can be increased, but try to keep the BVG-Black to 10-20%, not more.
+The percentage of **BVG-White** can be reduced if grays are present in the page. The percentage of **BVG-Yellow** can be increased, but try to keep the **BVG-Black** to 10-20%, not more.
 
-Background colors, i.e. BVG-Yellow and BVG-Black, can be used in form of squares or circles:
+Background colors, i.e. **BVG-Yellow** and **BVG-Black**, can be used in form of squares or circles:
 
 ![Comparison (2)](https://user-images.githubusercontent.com/33999424/74345750-d87de900-4dae-11ea-97ae-b35e73db5ae8.png)
 
@@ -58,7 +58,7 @@ Background colors, i.e. BVG-Yellow and BVG-Black, can be used in form of squares
 
 ## Font
 
-Roboto is the only font used in the app.
+**Roboto** is the only font used in the app.
 
 ### For web 
 
@@ -72,7 +72,7 @@ There are no specifications, but try not to use more than 3 different font-sizes
 
 ## Recommendations for text color use
 
-* For most of the text, use BVG-Black as a font-color.
-* Always use BVG-Black for text on BVG-Yellow or Secondary-Color background
-* Always use BVG-White for text on BVG-Black
-* Use Secondary-Color to emphasize one or a few words, but only on BVG-White background
+* For most of the text, use **BVG-Black** as a font-color.
+* Always use **BVG-Black** for text on **BVG-Yellow** or **Secondary-Color** background
+* Always use **BVG-White** for text on **BVG-Black**
+* Use **Secondary-Color** to emphasize one or a few words, but only on **BVG-White** background
