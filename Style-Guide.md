@@ -6,6 +6,8 @@ Although not the project logo, the e-bus icon can be used to showcase the app.
 
 # Colors
 
+## Color codes
+
 The primary color is taken from the BVG design guidelines:
 
 | Colors | HEX | CMYK | 
@@ -29,7 +31,14 @@ Shades of grey can also be used:
 
 | Colors | HEX | CMYK | 
 | ------------- | ------------- | ------------- | 
-| Gray-1 | #EFEFEF | 0/0/0/6 |
-| Gray-2 | #B0B0B0 | 0/0/0/31 |
-| Gray-3 | #D0D0D0 | 0/0/0/18 |
+| Grey-1 | #EFEFEF | 0/0/0/6 |
+| Grey-2 | #B0B0B0 | 0/0/0/31 |
+| Grey-3 | #D0D0D0 | 0/0/0/18 |
 
+## Recommendations for color use
+
+These are recommendations only, it is not needed to follow them strictly. But in general, try to use this color combination on a page:
+
+70% BVG-white, 20% BVG-Yellow, 10% BVG-Black
+
+The percentage of BVG-White can be reduced if greys are present in the page. The percentage of BVG-Yellow can be increased, but try to keep the BVG-Black to 10-20%, not more.
