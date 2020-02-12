@@ -25,10 +25,9 @@ A secondary color can also be used, but should be used only for smaller elements
 
 | Colors | HEX | CMYK | 
 | ------------- | ------------- | ------------- | 
-| Secondary-color | #17BEBB | 65/0/1/25 |
+| Secondary-Color | #17BEBB | 65/0/1/25 |
 
 Shades of grey can also be used:
-
 | Colors | HEX | CMYK | 
 | ------------- | ------------- | ------------- | 
 | Grey-1 | #EFEFEF | 0/0/0/6 |
@@ -48,10 +47,19 @@ Here is an example (First page where users land when starting the app):
 
 The percentage of BVG-White can be reduced if greys are present in the page. The percentage of BVG-Yellow can be increased, but try to keep the BVG-Black to 10-20%, not more.
 
-# Font
+# Text
+
+## Font
 
 Roboto is the only font used in the app.
 
 * For paragraph or main text (web), use normal weight (400) and 16px.
-* or headings (web), use bold (700) and 24px.
-*  emphasize a text, use bold (700). To reduce the importance of a text, use light (300).
+* For headings (web), use bold (700) and 24px.
+* To emphasize a text, use bold (700). To reduce the importance of a text, use light (300).
+
+## Recommendations for color text use
+
+* For most of the text, use BVG-Black as a font-color.
+* Always use BVG-Black for text on BVG-Yellow or Secondary-Color background
+* Always use BVG-White for text on BVG-Black
+* Use Secondary-Color to emphasize one or few words, but only on BVG-White background
