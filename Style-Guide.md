@@ -47,6 +47,12 @@ Here is an example (First page where users land when starting the app):
 
 The percentage of BVG-White can be reduced if greys are present in the page. The percentage of BVG-Yellow can be increased, but try to keep the BVG-Black to 10-20%, not more.
 
+Background colors, i.e. BVG-Yellow and BVG_Black, can be used in form of squares or circles:
+
+![Comparison (1)](https://user-images.githubusercontent.com/33999424/74345608-a2406980-4dae-11ea-974e-34495b2984e2.png)
+
+![iPhone X (7)](https://user-images.githubusercontent.com/33999424/74345619-a7051d80-4dae-11ea-82c4-8f6ed6419cb2.png)
+
 # Text
 
 ## Font
@@ -57,9 +63,9 @@ Roboto is the only font used in the app.
 * For headings (web), use bold (700) and 24px.
 * To emphasize a text, use bold (700). To reduce the importance of a text, use light (300).
 
-## Recommendations for color text use
+## Recommendations for text color use
 
 * For most of the text, use BVG-Black as a font-color.
 * Always use BVG-Black for text on BVG-Yellow or Secondary-Color background
 * Always use BVG-White for text on BVG-Black
-* Use Secondary-Color to emphasize one or few words, but only on BVG-White background
+* Use Secondary-Color to emphasize one or a few words, but only on BVG-White background
