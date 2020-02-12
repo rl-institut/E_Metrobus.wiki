@@ -10,7 +10,7 @@ Although not the project logo, the e-bus icon can be used to showcase the app.
 
 The primary color is taken from the BVG design guidelines:
 
-| Colors | Name | HEX | CMYK | 
+| Color | Name | HEX | CMYK | 
 | ------------- | ------------- | ------------- | ------------- | 
 | ![#F0D722](https://placehold.it/15/F0D722/000000?text=+) | BVG-Yellow | #F0D722 | 0/5/100/0 |
 
@@ -23,16 +23,17 @@ BVG-Yellow can be used in combination with:
 
 A secondary color can also be used, but should be used only for smaller elements. BVG-Yellow should always stay in the foreground.
 
-| Colors | HEX | CMYK | 
-| ------------- | ------------- | ------------- | 
-| Secondary-Color | #17BEBB | 65/0/1/25 |
+| Color | Name | HEX | CMYK | 
+| ------------- | ------------- | ------------- | ------------- |  
+| ![#17BEBB](https://placehold.it/15/17BEBB/000000?text=+) | Secondary-Color | #17BEBB | 65/0/1/25 |
 
 Shades of grey can also be used:
-| Colors | HEX | CMYK | 
-| ------------- | ------------- | ------------- | 
-| Grey-1 | #EFEFEF | 0/0/0/6 |
-| Grey-2 | #B0B0B0 | 0/0/0/31 |
-| Grey-3 | #D0D0D0 | 0/0/0/18 |
+
+| Color | Name | HEX | CMYK | 
+| ------------- | ------------- | ------------- | ------------- |  
+| ![#EFEFEF](https://placehold.it/15/EFEFEF/000000?text=+) | Grey-1 | #EFEFEF | 0/0/0/6 |
+| ![#B0B0B0](https://placehold.it/15/B0B0B0/000000?text=+) | Grey-2 | #B0B0B0 | 0/0/0/31 |
+| ![#D0D0D0](https://placehold.it/15/D0D0D0/000000?text=+) | Grey-3 | #D0D0D0 | 0/0/0/18 |
 
 ## Recommendations for color use
 
