@@ -49,9 +49,9 @@ The percentage of BVG-White can be reduced if greys are present in the page. The
 
 Background colors, i.e. BVG-Yellow and BVG_Black, can be used in form of squares or circles:
 
-![Comparison (1)](https://user-images.githubusercontent.com/33999424/74345608-a2406980-4dae-11ea-974e-34495b2984e2.png)
+![Comparison (2)](https://user-images.githubusercontent.com/33999424/74345750-d87de900-4dae-11ea-97ae-b35e73db5ae8.png)
 
-![iPhone X (7)](https://user-images.githubusercontent.com/33999424/74345619-a7051d80-4dae-11ea-82c4-8f6ed6419cb2.png)
+![iPhone X (8)](https://user-images.githubusercontent.com/33999424/74345763-dddb3380-4dae-11ea-9389-6af34afe267c.png)
 
 # Text
 
