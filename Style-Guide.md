@@ -47,3 +47,11 @@ Here is an example (First page where users land when starting the app):
 
 
 The percentage of BVG-White can be reduced if greys are present in the page. The percentage of BVG-Yellow can be increased, but try to keep the BVG-Black to 10-20%, not more.
+
+# Font
+
+Roboto is the only font used in the app.
+
+* For paragraph or main text (web), use normal weight (400) and 16px.
+* or headings (web), use bold (700) and 24px.
+*  emphasize a text, use bold (700). To reduce the importance of a text, use light (300).
