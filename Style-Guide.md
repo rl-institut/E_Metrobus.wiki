@@ -41,9 +41,9 @@ These are recommendations only, it is not needed to follow them strictly. But in
 
 70% BVG-white, 20% BVG-Yellow, 10% BVG-Black
 
-Here is an example:
+Here is an example (First page where users land when starting the app):
 
-![iPhone X (4)](https://user-images.githubusercontent.com/33999424/74341541-33f8a880-4da8-11ea-9029-8a0774977a40.png)
+![iPhone X (5)](https://user-images.githubusercontent.com/33999424/74341673-64404700-4da8-11ea-95a3-18b4aa8e37e7.png)
 
 
 The percentage of BVG-White can be reduced if greys are present in the page. The percentage of BVG-Yellow can be increased, but try to keep the BVG-Black to 10-20%, not more.
