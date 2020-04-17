@@ -119,6 +119,8 @@ They can be to define specific tasks that need to be tested and analyzed.
 
 ### Remote User Testing
 
+There is a lot of documentation available about that topic. From simple blogs to scientific papers.
+
 Steps: https://www.invisionapp.com/inside-design/6-tips-for-remote-user-testing/
 Templates: https://www.hotjar.com/usability-testing/template-checklist/
 
