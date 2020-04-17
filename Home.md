@@ -145,7 +145,11 @@ Examples:
 5. Perfom test
 
 6. Evaluate test
+https://www.hotjar.com/usability-testing/evaluation-analysis/
 Probably quantitative evaluation (it depends on the number of participants)
+
+7. Prioritize issues
+Critical, serious or minor
 
 ### Links
 [https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide](https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide)
