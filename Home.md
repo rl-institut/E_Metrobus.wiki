@@ -119,6 +119,9 @@ They can be to define specific tasks that need to be tested and analyzed.
 
 ### Remote User Testing
 
+Steps: https://www.invisionapp.com/inside-design/6-tips-for-remote-user-testing/
+Templates: https://www.hotjar.com/usability-testing/template-checklist/
+
 1. Planning phase:
 * Clear goal: What do we want to reach with the user testing?
 ** "We want to know if the users knew how to use the app on their own"
@@ -138,6 +141,11 @@ Examples:
 * In the case "We want to know if the users knew how to use the app on their own" -> Task: "Can you open the app and answer all the questions?"
 
 4. Pilot testing with colleagues before starting external testing
+
+5. Perfom test
+
+6. Evaluate test
+Probably quantitative evaluation (it depends on the number of participants)
 
 ### Links
 [https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide](https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide)
