@@ -130,12 +130,14 @@ They can be to define specific tasks that need to be tested and analyzed.
 
 2. Gather the participants
 
-3. Write tasks/survey
+3. Write clear, short tasks
 Tasks are useful for unmoderated testings.
 
 Examples:
 * In the case "We want to know if the users understood why the app exists" -> Task: "You enter the bus and see the poster. You are interested to see what it is all about but you don't have much time. After 2 minutes on the app, can you explain what it is about and why it exists?"
 * In the case "We want to know if the users knew how to use the app on their own" -> Task: "Can you open the app and answer all the questions?"
+
+4. Pilot testing with colleagues before starting external testing
 
 ### Links
 [https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide](https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide)
