@@ -142,7 +142,7 @@ Tasks are useful for unmoderated testings.
 Examples:
 
 * In the case "We want to know if the users understood why the app exists"
-  * Task: "You enter the bus and see the poster. You are interested to see what it is all about but you don't have much time. After 2 minutes on the app, can you explain what it is about and why it exists?"
+  * Task: "You enter the bus and see the poster. You want to know what it is all about but you don't have much time. After 2 minutes on the app, can you explain what it is about and why it exists?"
 * In the case "We want to know if the users knew how to use the app on their own"
   * Task: "Can you open the app and answer all the questions?"
 
@@ -156,6 +156,7 @@ https://www.hotjar.com/usability-testing/evaluation-analysis/
 Probably quantitative evaluation (it depends on the number of participants)
 
 7. Prioritize issues
+
 Critical, serious or minor
 
 ### Links
