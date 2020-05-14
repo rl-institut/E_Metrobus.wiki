@@ -166,6 +166,9 @@ Probably quantitative evaluation (it depends on the number of participants)
 
 Critical, serious or minor
 
+Link to User Testing Results
+[https://next.rl-institut.de/f/483059](https://next.rl-institut.de/f/483059)
+
 ### Links
 [https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide](https://www.netguru.com/blog/how-to-improve-the-ux-of-your-application-extensive-guide)
 
