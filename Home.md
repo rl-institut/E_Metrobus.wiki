@@ -148,8 +148,10 @@ Examples:
 * In the case "We want to know if the users learned new things"
   * "After you used the app, do you remember or can you find on the app your CO2-footprint with that bus trip?"
 * In all cases, some questions can be asked:
+  * "What did you learn?"
   * "What did you find good?"
   * "What did you find annoying/difficult to use?"
+  * "Do you have any suggestions for improving the app?"
 
 4. Pilot testing with colleagues before starting external testing
 
