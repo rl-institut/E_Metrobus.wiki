@@ -145,10 +145,11 @@ Examples:
   * Task: "You enter the bus and see the poster. You want to know what it is all about but you don't have much time. After 2 minutes on the app, can you explain what it is about and why it exists?"
 * In the case "We want to know if the users knew how to use the app on their own"
   * Task: "Can you open the app and answer all the questions?"
+* In the case "We want to know if the users learned new things"
+  * "After you used the app, do you remember or can you find on the app your CO2-footprint with that bus trip?"
 * In all cases, some questions can be asked:
   * "What did you find good?"
   * "What did you find annoying/difficult to use?"
-  * "Do you remember or can you find on the app your CO2-footprint with that bus trip?"
 
 4. Pilot testing with colleagues before starting external testing
 
